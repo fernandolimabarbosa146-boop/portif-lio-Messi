@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<!-- Informa ao navegador que o documento utiliza HTML5. Foi utilizado para definir a versão do HTML. -->
+
+<html lang="pt-br">
+<!-- Define o início do documento HTML e informa que o idioma da página é português brasileiro. -->
+
+<head>
+    <!-- Contém as configurações da página, como título, caracteres e estilos. -->
+
+    <meta charset="UTF-8">
+    <!-- Permite utilizar acentos e caracteres especiais corretamente. -->
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Faz a página se adaptar ao tamanho da tela de celulares e computadores. -->
+
+    <title>Portfólio Messi</title>
+    <!-- Define o título que aparece na aba do navegador. -->
+
+    <style>
+        /* Inicia a parte do CSS, responsável pela aparência da página. */
+
+        * {
+            /* O seletor universal aplica essas configurações a todos os elementos. */
+            margin: 0;
+            /* Remove as margens externas padrão. */
+
+            padding: 0;
+            /* Remove os espaçamentos internos padrão. */
+
+            box-sizing: border-box;
+            /* Faz o tamanho dos elementos incluir bordas e espaçamentos. */
+
+            scroll-behavior: smooth;
+            /* Faz a navegação entre as seções acontecer suavemente. */
+        }
+
+        body {
+            /* Define a aparência geral do corpo da página. */
+            font-family: Arial, sans-serif;
+            /* Escolhe a fonte utilizada nos textos. */
+
+            background-color: #f0f4f8;
+            /* Define a cor de fundo da página. */
+
+            color: #222;
+            /* Define a cor padrão dos textos. */
+        }
+
+        /* Menu fixo */
+        nav {
+            /* Estiliza o menu de navegação. */
+            background-color: #0756a3;
+            /* Coloca a cor azul no fundo do menu. */
+
+            padding: 20px;
+            /* Adiciona espaço interno ao menu. */
+
+            text-align: center;
+            /* Centraliza os links do menu. */
+
+            position: fixed;
+            /* Mantém o menu fixo na tela durante a rolagem. */
+
+            top: 0;
+            /* Posiciona o menu no topo da página. */
+
+            width: 100%;
+            /* Faz o menu ocupar toda a largura da tela. */
+
+            z-index: 1000;
+            /* Mantém o menu na frente dos outros elementos. */
+        }
+
+        nav a {
+            /* Estiliza os links que estão dentro do menu. */
+            color: white;
+            /* Deixa os textos dos links brancos. */
+
+            text-decoration: none;
+            /* Remove o sublinhado dos links. */
+
+            margin: 15px;
+            /* Cria espaço entre os links. */
+
+            font-weight: bold;
+            /* Deixa os textos em negrito. */
+        }
+
+        nav a:hover {
+            /* Aplica um efeito quando o mouse passa sobre os links. */
+            color: #b9dcff;
+            /* Muda a cor do link para azul-claro. */
+        }
+
+        /* Conteúdo principal */
+        section {
+            /* Define o estilo das seções do portfólio. */
+            padding: 100px 30px;
+            /* Adiciona espaçamento interno para organizar o conteúdo. */
+
+            min-height: 400px;
+            /* Garante uma altura mínima para cada seção. */
+
+            text-align: center;
+            /* Centraliza os textos e elementos. */
+
+            scroll-margin-top: 60px;
+            /* Cria um espaço no topo ao navegar pelas seções, evitando que o menu cubra o conteúdo. */
+        }
+
+        #inicio {
+            /* Identifica e estiliza especificamente a seção de início. */
+            margin-top: 60px;
+            /* Adiciona espaço acima da seção. */
+
+            background-color: #dcecff;
+            /* Define uma cor de fundo diferente para destacar o início. */
+        }
+
+        h1 {
+            /* Estiliza o título principal da página. */
+            color: #0756a3;
+            /* Define a cor azul do título. */
+
+            margin-bottom: 20px;
+            /* Adiciona espaço abaixo do título. */
+        }
+
+        h2 {
+            /* Estiliza os títulos secundários das seções. */
+            color: #0756a3;
+            /* Define a cor azul dos títulos. */
+
+            margin-bottom: 20px;
+            /* Adiciona espaço abaixo dos títulos. */
+        }
+
+        p {
+            /* Estiliza os parágrafos da página. */
+            font-size: 18px;
+            /* Define o tamanho da letra. */
+
+            line-height: 1.6;
+            /* Aumenta o espaço entre as linhas para facilitar a leitura. */
+
+            max-width: 700px;
+            /* Limita a largura dos parágrafos. */
+
+            margin: auto;
+            /* Centraliza os parágrafos horizontalmente. */
+        }
+
+        img {
+            /* Estiliza as imagens utilizadas na página. */
+            width: 250px;
+            /* Define a largura da imagem. */
+
+            border-radius: 15px;
+            /* Arredonda os cantos da imagem. */
+
+            margin-top: 20px;
+            /* Adiciona espaço acima da imagem. */
+        }
+
+        footer {
+            /* Estiliza o rodapé da página. */
+            background-color: #0756a3;
+            /* Define o fundo azul do rodapé. */
+
+            color: white;
+            /* Deixa o texto branco. */
+
+            text-align: center;
+            /* Centraliza o texto do rodapé. */
+
+            padding: 20px;
+            /* Adiciona espaço interno ao rodapé. */
+        }
+    </style>
+    <!-- Finaliza o CSS da página. -->
+
+</head>
+<!-- Finaliza a área de configurações do documento. -->
+
+<body>
+    <!-- Inicia o corpo da página, onde fica todo o conteúdo visível. -->
+
+    <!-- Menu de navegação -->
+    <nav>
+        <!-- Cria o menu de navegação, utilizado para acessar as diferentes partes do portfólio. -->
+
+        <a href="#inicio">Início</a>
+        <!-- Cria um link que leva até a seção com id inicio. -->
+
+        <a href="#sobre">Sobre</a>
+        <!-- Cria um link que leva até a seção com id sobre. -->
+
+        <a href="#carreira">Carreira</a>
+        <!-- Cria um link que leva até a seção com id carreira. -->
+
+        <a href="#titulos">Títulos</a>
+        <!-- Cria um link que leva até a seção com id titulos. -->
+    </nav>
+    <!-- Finaliza o menu de navegação. -->
+
+    <!-- Início -->
+    <section id="inicio">
+        <!-- Cria a primeira seção do portfólio. O id permite que o menu encontre essa parte. -->
+
+        <h1>Lionel Messi</h1>
+        <!-- Apresenta o título principal da página, destacando o nome do jogador. -->
+
+        <p>
+            <!-- Cria um parágrafo para apresentar o portfólio. -->
+            Bem-vindo ao portfólio de Lionel Messi,
+            um dos maiores jogadores de futebol da história.
+        </p>
+        <!-- Finaliza o parágrafo. -->
+
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c1/Lionel_Messi_20180626.jpg/500px-Lionel_Messi_20180626.jpg"
+        alt="Lionel Messi">
+        <!-- Insere uma imagem de Messi. O src indica o endereço da imagem e o alt descreve a imagem caso ela não carregue. -->
+
+    </section>
+    <!-- Finaliza a seção inicial. -->
+
+    <!-- Sobre -->
+    <section id="sobre">
+        <!-- Cria a seção sobre, identificada pelo id para permitir a navegação pelo menu. -->
+
+        <h2>Sobre Messi</h2>
+        <!-- Apresenta o título da seção. -->
+
+        <p>
+            <!-- Inicia o parágrafo com informações sobre o jogador. -->
+           Nascido em Rosário em 1987, Lionel Messi cresceu ligado ao futebol desde cedo, enfrentou na infância o diagnóstico de deficiência do hormônio do crescimento e precisou amadurecer rápido ao mudar de país ainda garoto. Canhoto de centro de gravidade baixo, controle curto e leitura de jogo rara, sempre chamou atenção pelo contraste entre o perfil reservado fora de campo e a capacidade de decidir partidas com dribles, passes verticais e finalizações precisas.
+        </p>
+        <!-- Finaliza o parágrafo. -->
+
+    </section>
+    <!-- Finaliza a seção sobre. -->
+
+    <!-- Carreira -->
+    <section id="carreira">
+        <!-- Cria a seção destinada às informações sobre a carreira de Messi. -->
+
+        <h2>Carreira</h2>
+        <!-- Define o título da seção. -->
+
+        <p>
+            <!-- Inicia o parágrafo sobre a trajetória profissional do jogador. -->
+            Na carreira, formou-se em La Masia após deixar o Newell's Old Boys em 2000 e virou o maior nome da história do Barcelona (2004–2021), com 672 gols em 778 jogos, 10 Campeonatos Espanhóis, 4 Ligas dos Campeões e marcas como 91 gols em 2012. Depois de passar pelo Paris Saint-Germain (2021–2023), levou seu protagonismo ao Inter Miami em 2023, enquanto pela Seleção Argentina superou vice-campeonatos para conquistar o ouro olímpico de 2008, as Copas América de 2021 e 2024 e a Copa do Mundo de 2022, chegando aos 39 anos com oito Bolas de Ouro, mais de 930 gols e participação também no Mundial de 2026.
+        </p>
+        <!-- Finaliza o parágrafo. -->
+
+    </section>
+    <!-- Finaliza a seção carreira. -->
+
+    <!-- Títulos -->
+    <section id="titulos">
+        <!-- Cria a seção que apresenta as principais conquistas do jogador. -->
+
+        <h2>Principais Títulos</h2>
+        <!-- Define o título da seção de conquistas. -->
+
+        <p>
+            <!-- Utiliza um parágrafo para organizar a apresentação dos títulos. -->
+            • Copa do Mundo de 2022<br>
+            <!-- Apresenta uma conquista e utiliza br para pular uma linha. -->
+
+            • Copa América de 2021 e 2024<br>
+            <!-- Apresenta outra conquista e utiliza br para quebrar a linha. -->
+
+            • 4 Champions League<br>
+            <!-- Apresenta mais uma conquista e utiliza br para quebrar a linha. -->
+
+            • 8 Bolas de Ouro
+            <!-- Apresenta a última conquista. -->
+        </p>
+        <!-- Finaliza o parágrafo. -->
+
+    </section>
+    <!-- Finaliza a seção de títulos. -->
+
+    <footer>
+        <!-- Cria o rodapé, utilizado para apresentar a identificação do portfólio. -->
+
+        <p>Portfólio de Lionel Messi - 2026</p>
+        <!-- Apresenta o texto de identificação no rodapé. -->
+
+    </footer>
+    <!-- Finaliza o rodapé. -->
+
+</body>
+<!-- Finaliza o corpo da página. -->
+
+</html>
+<!-- Finaliza o documento HTML. -->
